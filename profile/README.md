@@ -16,7 +16,7 @@
 
 | 이름 | 역할 | 담당 |
 | :---: | :---: | :--- |
-| **변한빛** | 🎯 TD | BSP · Firmware · App |
+| **변한빛** | 🎯 Lead | BSP · Firmware · App |
 | **김우석** | | BSP · Firmware |
 | **김석환** | | Firmware |
 | **김선중** | | AI · Firmware |
