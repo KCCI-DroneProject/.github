@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" width="1400" height="850">
+<style>text{font-family:"Noto Sans KR","UnDotum",sans-serif;text-anchor:middle;fill:#1b2536}.t{font-size:21px;font-weight:bold}.s{font-size:16px;fill:#536074}.l{font-size:16px;fill:#354157}.p{font-size:22px;font-weight:bold;text-anchor:start}</style>
+<defs><marker id="a" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#273449"/></marker><marker id="b" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L9 4L0 8z" fill="#8a94a3"/></marker></defs>
+<rect width="1400" height="850" fill="#fff"/>
+<text x="40" y="52" style="font-size:30px;font-weight:bold;text-anchor:start">K-Drone 시스템 구조</text>
+<path class="flow" d="M1080 43H1140" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="1178" y="49" class="l">동작 중</text>
+<path class="plan" d="M1240 43H1300" fill="none" stroke="#8a94a3" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#b)"/>
+<text x="1338" y="49" class="l">예정</text>
+<rect x="40" y="80" width="640" height="420" rx="18" fill="#eaf1fd"/><text x="66" y="117" class="p" fill="#2563c9">드론</text>
+<rect x="860" y="80" width="500" height="420" rx="18" fill="#e7f5ef"/><text x="886" y="117" class="p" fill="#16825d">지상</text>
+<rect x="40" y="530" width="1320" height="290" rx="18" fill="#fcf1e4"/><text x="66" y="567" class="p" fill="#a65a10">빌드 · 배포 (Raspberry Pi 5)</text>
+<rect x="70" y="150" width="170" height="80" rx="10" fill="#fff" stroke="#2563c9" stroke-width="2.5"/>
+<text x="155.0" y="186.0" class="t">카메라</text>
+<text x="155.0" y="211.0" class="s">OV3660</text>
+<rect x="350" y="140" width="300" height="100" rx="10" fill="#fff" stroke="#2563c9" stroke-width="2.5"/>
+<text x="500.0" y="186.0" class="t">ESP32-S3</text>
+<text x="500.0" y="211.0" class="s">영상 촬영 · 전송</text>
+<rect x="70" y="315" width="170" height="66" rx="10" fill="#fff" stroke="#2563c9" stroke-width="2.5"/>
+<text x="155.0" y="344.0" class="t">IMU 2개</text>
+<text x="155.0" y="369.0" class="s">BMI088 · BMI270</text>
+<rect x="70" y="405" width="170" height="66" rx="10" fill="#fff" stroke="#2563c9" stroke-width="2.5"/>
+<text x="155.0" y="445.0" class="t">모터 4개</text>
+<rect x="350" y="325" width="300" height="135" rx="10" fill="#fff" stroke="#2563c9" stroke-width="2.5"/>
+<text x="500.0" y="388.5" class="t">STM32H743</text>
+<text x="500.0" y="413.5" class="s">자세 추정 · 제어 (1ms 주기)</text>
+<rect x="890" y="140" width="400" height="100" rx="10" fill="#fff" stroke="#16825d" stroke-width="2.5"/>
+<text x="1090.0" y="186.0" class="t">Jetson-ControllerUI</text>
+<text x="1090.0" y="211.0" class="s">영상 수신 · 조종 화면 · AI 연산(예정)</text>
+<rect x="890" y="395" width="400" height="80" rx="10" fill="#fff" stroke="#16825d" stroke-width="2.5"/>
+<text x="1090.0" y="431.0" class="t">Pi5-ControlServer</text>
+<text x="1090.0" y="456.0" class="s">웹 대시보드 · OTA 버전 목록</text>
+<rect x="890" y="290" width="400" height="70" rx="10" fill="#fff" stroke="#16825d" stroke-width="2.5"/>
+<text x="1090.0" y="321.0" class="t">PC</text>
+<text x="1090.0" y="346.0" class="s">영상 보기</text>
+<path class="plan" d="M1090 240V288" fill="none" stroke="#8a94a3" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#b)"/>
+<text x="1150" y="270" class="l">영상 전달</text>
+<rect x="70" y="640" width="170" height="80" rx="10" fill="#fff" stroke="#a65a10" stroke-width="2.5"/>
+<text x="155.0" y="676.0" class="t">GitHub</text>
+<text x="155.0" y="701.0" class="s">팀 저장소</text>
+<rect x="400" y="630" width="250" height="100" rx="10" fill="#fff" stroke="#a65a10" stroke-width="2.5"/>
+<text x="525.0" y="676.0" class="t">Pi5-JenkinsServer</text>
+<text x="525.0" y="701.0" class="s">자동 빌드</text>
+<rect x="890" y="595" width="400" height="76" rx="10" fill="#fff" stroke="#a65a10" stroke-width="2.5"/>
+<text x="1090.0" y="629.0" class="t">Pi5-FileServer</text>
+<text x="1090.0" y="654.0" class="s">펌웨어 · 앱 보관</text>
+<rect x="890" y="715" width="220" height="76" rx="10" fill="#fff" stroke="#a65a10" stroke-width="2.5"/>
+<text x="1000.0" y="749.0" class="t">Pi5-SlackBotServer</text>
+<text x="1000.0" y="774.0" class="s">젬쨩</text>
+<rect x="1200" y="715" width="130" height="76" rx="10" fill="#fff" stroke="#a65a10" stroke-width="2.5"/>
+<text x="1265.0" y="749.0" class="t">Slack</text>
+<text x="1265.0" y="774.0" class="s">팀 채널</text>
+<path class="flow" d="M240 190H348" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="294" y="178" class="l">JPEG</text>
+<path class="flow" d="M240 348H348" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="294" y="337" class="l">SPI</text>
+<path class="flow" d="M350 438H242" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="294" y="427" class="l">DShot</text>
+<path class="flow" d="M650 172H888" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="770" y="160" class="l">영상 (Wi-Fi · UDP)</text>
+<path class="plan" d="M500 240V323" fill="none" stroke="#8a94a3" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#b)"/>
+<text x="560" y="288" class="l">조종 (UART)</text>
+<path class="plan" d="M890 212H652" fill="none" stroke="#8a94a3" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#b)"/>
+<path d="M890 435H770V212" fill="none" stroke="#8a94a3" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="724" y="330" class="l">조종 입력</text>
+<path class="flow" d="M240 680H398" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="319" y="668" class="l">30분마다 확인</text>
+<path class="flow" d="M650 660H770V633H888" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="815" y="621" class="l">빌드 파일</text>
+<path class="flow" d="M650 700H770V753H888" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="815" y="741" class="l">빌드 결과</text>
+<path class="flow" d="M1110 753H1198" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+<text x="1153" y="741" class="l">알림</text>
+<path class="flow" d="M1290 633H1326V435H1292" fill="none" stroke="#273449" stroke-width="2.5"  marker-end="url(#a)"/>
+</svg>
